@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #EAF2FB;
+  color: #173A6A;
+}
+
+.btn-primary {
+  @apply bg-pastoral-blueDark text-white font-body font-semibold py-3 px-6 rounded-xl2 shadow-sm hover:bg-pastoral-navy transition-colors;
+}
+
+.btn-gold {
+  @apply bg-pastoral-gold text-pastoral-navy font-body font-bold py-3 px-6 rounded-xl2 shadow-sm hover:brightness-95 transition;
+}
+
+.card {
+  @apply bg-white rounded-xl2 shadow-sm border border-pastoral-blue/10 p-6;
+}
